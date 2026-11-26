@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "released_at": "2026-11-27",
+  "skill": "SKILL.md",
+  "api": "references/API.md",
+  "changelog": "CHANGELOG.md",
+  "version_url": "https://raw.githubusercontent.com/qingklearn/qingmuli-skills/main/template-factory/version.json"
+}
